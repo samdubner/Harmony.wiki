@@ -2,9 +2,9 @@ Harmony is a Discord clone that allows users to send messages in specific channe
 
 ## MVP List
 
-### 1. New account creation, login, and guest/demo login
+### 1. Hosting on Heroku
 ### 2. A production README
-### 3. Hosting on Heroku
+### 3. New Account Creation / Login
 
 ### 4. Servers
 * Adequate styling
