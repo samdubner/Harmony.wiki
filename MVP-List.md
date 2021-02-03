@@ -23,4 +23,4 @@ Harmony is a Discord clone that allows users to send messages in specific channe
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 7. A production README (02/2021, 0.5 days)
+### 7. A production README (02/19/2021, 0.5 days)
