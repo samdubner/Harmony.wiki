@@ -2,7 +2,7 @@
 ```js
 {
 	entities: {
-		users: {},
+		members: {},
 		servers: {},
 		groups: {},
 	},
@@ -10,7 +10,7 @@
 		currentUser: 1
 	},
 	ui: {
-		modalOpen: true
+		modalOpen: true / false
 	},
 	errors: {
 		userErrors: [],
