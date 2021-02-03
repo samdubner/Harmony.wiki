@@ -5,6 +5,7 @@
 		user: {},
 		servers: {},
 		groups: {},
+		messages: {},
 	},
 	session: {
 		currentUser: 1
