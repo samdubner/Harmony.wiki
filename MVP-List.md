@@ -1,4 +1,6 @@
-# MVP List
+Harmony is a Discord clone that allows users to send messages in specific channels within larger public communities or privately to other users.
+
+## MVP List
 
 1. New account creation, login, and guest/demo login
 2. A production README
