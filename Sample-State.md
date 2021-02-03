@@ -2,7 +2,7 @@
 ```js
 {
 	entities: {
-		user: {},
+		users: {},
 		servers: {},
 		groups: {},
 		messages: {},
