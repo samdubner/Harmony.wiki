@@ -1,9 +1,10 @@
 ## Top Level State Shape
-```
+```json
 {
 	entities: {
 		users: {},
-		posts: {}
+		servers: {},
+		groups: {},
 	},
 	session: {
 		currentUser: 1
