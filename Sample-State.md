@@ -1,5 +1,5 @@
 ## Top Level State Shape
-```json
+```js
 {
 	entities: {
 		users: {},
