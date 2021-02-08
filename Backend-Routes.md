@@ -28,7 +28,10 @@
 * `DELETE /api/groups/:group_id` `GroupsController#destroy`
 
 ### `messages`
-* `GET /api/messages` `MessagesController#index`
+* `POST /api/messages` `MessagesController#create`
+* `DELETE /api/messages` `MessagesController#destroy`
+* `PATCH /api/messages` `MessagesController#update`
+* `PUT /api/messages` `MessagesController#update`
 
 ### `session`
 * `POST /api/session` `SessionsController#create`
