@@ -1,4 +1,4 @@
 # HTML
-* `GET /``StaticPagesController#root`
+* `GET /` `StaticPagesController#root`
 
 # API ENDPOINTS (BACKEND)
