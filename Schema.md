@@ -1,5 +1,5 @@
 ## `users`
-| **column name**   | **data type** | **details**                   |
+| **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
@@ -21,12 +21,20 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `name`          | string        | not null, indexed, unique      |
-| `server_id`     | integer       | not null, indexed, foreign key |
+| `channel_id`     | integer       | not null, indexed, foreign key |
 | `topic`         | string        |                                |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 * `server_id` references the `servers` table
 * `topic` is optional
 ## `groups`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null, indexed     |
+| `owner_id`      | integer       | not null, indexed, foreign key     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 ## `messages`
 ## `user_servers`
+## `user_groups`
