@@ -24,6 +24,7 @@
 | `server_id`     | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* `server_id` references the `servers` table
 ## `groups`
 ## `messages`
 ## `user_servers`
