@@ -27,7 +27,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `name`          | string        | not null, indexed, unique      |
-| `channel_id`     | integer       | not null, indexed, foreign key |
+| `server_id`     | integer       | not null, indexed, foreign key |
 | `topic`         | string        |                                |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
