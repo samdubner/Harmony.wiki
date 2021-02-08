@@ -37,5 +37,31 @@
 | `updated_at`    | datetime      | not null              |
 * `owner_id` references the `users` table
 ## `messages`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `content`       | text          | not null                       |
+| `owner_id`      | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+* `owner_id` references the `users` table
 ## `user_servers`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `server_id`     | integer       | not null, indexed, foreign key |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+* `server_id` references the `servers` table
+* `user_id` references the `users` table
 ## `user_groups`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `group_id`      | integer       | not null, indexed, foreign key |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+* `group_id` references the `groups` table
+* `user_id` references the `users` table
