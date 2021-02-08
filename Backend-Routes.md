@@ -14,10 +14,10 @@
 * `PATCH /api/servers/:server_id` `ServersController#update`
 * `PUT /api/servers/:server_id` `ServersController#update`
 ### `channels`
-* `POST` /api/channels `ChannelsController#create`
-* `DELETE` /api/channels` `ChannelsController#destroy`
-* `PATCH` /api/channels/`:channel_id` `ChannelsController#update`
-* `PUT` /api/channels/`:channel_id` `ChannelsController#update`
+* `POST /api/channels` `ChannelsController#create`
+* `DELETE /api/channels` `ChannelsController#destroy`
+* `PATCH /api/channels/:channel_id` `ChannelsController#update`
+* `PUT /api/channels/:channel_id` `ChannelsController#update`
 ### `groups`
 * `GET /api/channels`
 ### `messages`
