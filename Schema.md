@@ -22,9 +22,11 @@
 | `id`            | integer       | not null, primary key          |
 | `name`          | string        | not null, indexed, unique      |
 | `server_id`     | integer       | not null, indexed, foreign key |
+| `topic`         | string        |                                |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 * `server_id` references the `servers` table
+* `topic` is optional
 ## `groups`
 ## `messages`
 ## `user_servers`
