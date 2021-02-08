@@ -15,6 +15,7 @@
 | `owner_id`      | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* `owner_id` references the `users` table
 ## `channels`
 ## `groups`
 ## `messages`
