@@ -5,4 +5,5 @@ Welcome to the Harmony wiki!
 [Harmony Live]()
 * [MVP List](MVP-List)
 * [Sample State](Sample-State)
-* [Schema](Schema)
+* [Database Schema](Schema)
+* [Backend Routes](Backend-Routes)
