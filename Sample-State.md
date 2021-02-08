@@ -2,10 +2,41 @@
 ```js
 {
 	entities: {
-		users: {},
-		servers: {},
-		groups: {},
-		messages: {},
+		users: {
+                    1: {
+                        id: 1,
+                        username: "sampleUser"
+                    }
+                },
+		servers: {
+                    1: {
+                        id: 1,
+                        name: "sampleServer",
+                        owner: 1
+                    }
+                },
+		groups: {
+                    1: {
+                        id: 1,
+                        name: "sampleGroup",
+                        owner: 1
+                    }
+                },
+                channels: {
+                    1: {
+                        id: 1,
+                        name: "sampleChannel",
+                        server: 1,
+                        topic: "sampleChannel's topic"
+                    }
+                }
+		messages: {
+                    1: {
+                        id: 1
+                        content: "Hello World!",
+                        owner: 1
+                    }
+                },
 	},
 	session: {
 		currentUser: 1
@@ -14,9 +45,8 @@
 		modalOpen: true / false
 	},
 	errors: {
-		userErrors: [],
-		sessionErrors: [],
-		postErrors: []
+		userErrors: ["Cannot have a blank username"],
+		sessionErrors: ["Cannot send an empty messages"]
 	}
 }
 ```
