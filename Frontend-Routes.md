@@ -1,5 +1,5 @@
 # Frontend Routes and Components
-* `/signup` - signup page
++ `/signup` - signup page
     +SessionForm
 * `/login` - login page
     +SessionForm
