@@ -33,5 +33,5 @@
 * `PUT /api/messages` `MessagesController#update`
 
 ### `session`
-* `POST /api/session` `SessionsController#create`- login
+* `POST /api/session` `SessionsController#create` - login
 * `DELETE /api/session` `SessionsController#destroy` - logout
