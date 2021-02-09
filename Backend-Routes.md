@@ -3,36 +3,35 @@
 
 # API ENDPOINTS (BACKEND)
 ### `users`
-* `GET /api/users` `UsersController#index`
-* `POST /api/users` `UsersController#create`
-* `PATCH /api/users` `UsersController#update`
+* `POST /api/users` `UsersController#create` - Create a new user
+* `PATCH /api/users` `UsersController#update` - Update a user's username/password
 
 ### `servers`
-* `GET /api/servers` `ServersController#index`
-* `POST /api/servers` `ServersController#create`
-* `GET /api/servers/:server_id` `ServersController#show`
-* `DELETE /api/servers/:server_id` `ServersController#destroy`
-* `PATCH /api/servers/:server_id` `ServersController#update`
+* `GET /api/servers` `ServersController#index` - Get a server's information
+* `POST /api/servers` `ServersController#create` - Create a new server
+* `GET /api/servers/:server_id` `ServersController#show` - Get a server's channels
+* `DELETE /api/servers/:server_id` `ServersController#destroy` - Delete a server
+* `PATCH /api/servers/:server_id` `ServersController#update`- Update a server's name
 * `PUT /api/servers/:server_id` `ServersController#update`
 
 ### `channels`
-* `POST /api/channels` `ChannelsController#create`
-* `DELETE /api/channels` `ChannelsController#destroy`
-* `PATCH /api/channels/:channel_id` `ChannelsController#update`
+* `POST /api/channels` `ChannelsController#create` - Create a new channel
+* `DELETE /api/channels` `ChannelsController#destroy` - Delete a channel
+* `PATCH /api/channels/:channel_id` `ChannelsController#update` - Update a channel's name/topic
 * `PUT /api/channels/:channel_id` `ChannelsController#update`
 
 ### `groups`
-* `GET /api/groups` `GroupsController#index`
-* `GET /api/groups/:group_id` `GroupsController#show`
-* `POST /api/groups` `GroupsController#create`
-* `DELETE /api/groups/:group_id` `GroupsController#destroy`
+* `GET /api/:user_id/groups` `GroupsController#index` - Get all of a user's groups
+* `GET /api/groups/:group_id` `GroupsController#show` - Delete a group
+* `POST /api/groups` `GroupsController#create` - Create a new group
+* `DELETE /api/groups/:group_id` `GroupsController#destroy` - Delete a group
 
 ### `messages`
-* `POST /api/messages` `MessagesController#create`
-* `DELETE /api/messages` `MessagesController#destroy`
-* `PATCH /api/messages` `MessagesController#update`
+* `POST /api/messages` `MessagesController#create` - create a message
+* `DELETE /api/messages` `MessagesController#destroy`- delete a message
+* `PATCH /api/messages` `MessagesController#update`- edit a message
 * `PUT /api/messages` `MessagesController#update`
 
 ### `session`
-* `POST /api/session` `SessionsController#create`
-* `DELETE /api/session` `SessionsController#destroy`
+* `POST /api/session` `SessionsController#create`- login
+* `DELETE /api/session` `SessionsController#destroy` - logout
