@@ -1,6 +1,6 @@
 # Frontend Routes and Components
 + `/signup` - signup page
-    +SessionForm
+    + SessionForm
 * `/login` - login page
     +SessionForm
 * `/home` - home page
