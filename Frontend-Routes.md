@@ -20,3 +20,11 @@
     + UserIndex
         + UserIndexItem
 + `/groups/:groupId` - when viewing any group
+    + ServerIndex
+        + ServerIndexItem
+    + GroupIndex
+        + GroupIndexItem
+    + MessageIndex
+        + MessageIndexItem
+    + UserIndex
+        + UserIndexItem
