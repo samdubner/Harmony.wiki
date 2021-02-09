@@ -33,8 +33,7 @@
 | `updated_at`    | datetime      | not null                       |
 * `server_id` references the `servers` table
 * `topic` is optional
-* index on `name, unique: true`
-* index on `channel_id`
+* index on `[channel_id, name], unique: true`
 
 ## `groups`
 | **column name** | **data type** | **details**           |
