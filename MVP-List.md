@@ -1,4 +1,4 @@
-Harmony is a Discord clone that allows users to send messages in specific channels within larger public communities or privately to other users.
+Harmony is a Discord clone that allows users to send messages in specific channels within larger public servers or privately to other users.
 
 ## MVP List
 
