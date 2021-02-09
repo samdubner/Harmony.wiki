@@ -6,11 +6,17 @@
 + `/home` - home page
     + ServerIndex
         + ServerIndexItem
+    + GroupIndex
+        + GroupIndexItem
+    + UserIndex
+        + UserIndexItem
++ `/servers/:serverId` - when viewing any channel in a server
+    + ServerIndex
+        + ServerIndexItem
     + ChannelIndex
         + ChannelIndexItem
     + MessageIndex
         + MessageIndexItem
     + UserIndex
         + UserIndexItem
-+ `/servers/:serverId` - when viewing any channel in a server
 + `/groups/:groupId` - when viewing any group
