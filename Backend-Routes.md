@@ -9,10 +9,10 @@
 ### `servers`
 * `GET /api/users/:user_id/servers` `ServersController#index` - Get a user's server list
 * `POST /api/servers` `ServersController#create` - Create a new server
-* `GET /api/servers/:server_id` `ServersController#show` - Get a server's channels
-* `DELETE /api/servers/:server_id` `ServersController#destroy` - Delete a server
-* `PATCH /api/servers/:server_id` `ServersController#update`- Update a server's name
-* `PUT /api/servers/:server_id` `ServersController#update`
+* `GET /api/servers/:id` `ServersController#show` - Get a server's channels
+* `DELETE /api/servers/:id` `ServersController#destroy` - Delete a server
+* `PATCH /api/servers/:id` `ServersController#update`- Update a server's name
+* `PUT /api/servers/:id` `ServersController#update`
 
 ### `channels`
 * `POST /api/channels` `ChannelsController#create` - Create a new channel
