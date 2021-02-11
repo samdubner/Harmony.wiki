@@ -7,7 +7,7 @@
 * `PATCH /api/users` `UsersController#update` - Update a user's username/password
 
 ### `servers`
-* `GET /api/:user_id/servers` `ServersController#index` - Get a user's server list
+* `GET /api/users/:user_id/servers` `ServersController#index` - Get a user's server list
 * `POST /api/servers` `ServersController#create` - Create a new server
 * `GET /api/servers/:server_id` `ServersController#show` - Get a server's channels
 * `DELETE /api/servers/:server_id` `ServersController#destroy` - Delete a server
