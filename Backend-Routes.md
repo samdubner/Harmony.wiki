@@ -35,3 +35,11 @@
 ### `session`
 * `POST /api/session` `SessionsController#create` - login
 * `DELETE /api/session` `SessionsController#destroy` - logout
+
+### `user_servers`
+* `POST /api/user_servers` `UserServersController#create` - Join a server
+* `DELETE /api/user_servers/:id` `UserServersController#destroy` - Leave a server
+
+### `user_groups`
+* `POST /api/user_groups` `UserGroupsController#create` - Join a group
+* `DELETE /api/user_groups/:id` `UserGroupsController#destroy` - Leave a group
