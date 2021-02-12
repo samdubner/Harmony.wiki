@@ -21,7 +21,7 @@
 * `PUT /api/channels/:channel_id` `ChannelsController#update`
 
 ### `groups`
-* `GET /api/:user_id/groups` `GroupsController#index` - Get all of a user's groups
+* `GET /api/users/:user_id/groups` `GroupsController#index` - Get all of a user's groups
 * `GET /api/groups/:group_id` `GroupsController#show` - Get a group's information
 * `POST /api/groups` `GroupsController#create` - Create a new group
 * `DELETE /api/groups/:group_id` `GroupsController#destroy` - Delete a group
