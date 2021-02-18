@@ -14,13 +14,15 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `name`          | string        | not null, indexed      |
+| `name`          | string        | not null, indexed              |
 | `owner_id`      | integer       | not null, indexed, foreign key |
+| `invite`        | string        | not null, indexed, unique      |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 * `owner_id` references the `users` table
 * index on `name`
 * index on `owner_id`
+* index on `invite, unique: true`
 
 ## `channels`
 | **column name** | **data type** | **details**                    |
